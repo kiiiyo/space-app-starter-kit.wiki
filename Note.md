@@ -1,6 +1,10 @@
 
 ## Research
 
+### BootCamp
+
+- [【2023年版】エンジニア向け読むべき資料まとめ](https://qiita.com/KNR109/items/160e7d14ef5d08a88a8f)
+
 ### Youtube Sample
 
 - [Build a Instagram Clone with Next.js 14, Server Actions, Prisma, PlanetScale, MySQL and NextAuth](https://www.youtube.com/watch?v=qIO803qh420)
