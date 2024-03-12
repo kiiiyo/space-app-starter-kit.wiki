@@ -6,4 +6,7 @@
 
 | Page Name | Auth | Description |
 | --- | --- | --- |
-| TBD | TBD | TBD |
+| TopPage | TBD | TBD |
+| Sign In Page | TBD | TBD |
+| Dashboard Page | TBD | TBD |
+| Dashboard Page | TBD | TBD |
